@@ -1,0 +1,4 @@
+Starting log scan at Sun Nov  9 14:12:41 IST 2025...
+Searching (case-insensitive) for keywords: ERROR|WARNING|Failed|CRITICAL in /var/log/system.log
+--------------------------------------------------
+No alerts found.
